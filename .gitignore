@@ -1,0 +1,16 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Data files (uncomment if you don't want to track processed data)
+# data/processed/
+# data/raw/*.csv
+
+# Output files (uncomment if you don't want to track outputs)
+# output/
+
+# OS
+.DS_Store
+Thumbs.db
